@@ -1,3 +1,4 @@
+#file tidak tersimpan sebagai file, tambahkan file writing pada dftr()
 item = []
 
 def tmbh():
