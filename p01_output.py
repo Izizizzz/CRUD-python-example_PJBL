@@ -1,0 +1,6 @@
+print("hello world")
+print("ini","itu","this","that")
+print("ini","itu","this","that",sep="_")
+print("ini","itu","this","that",sep="")
+print("abcd",end="")
+print("def")
